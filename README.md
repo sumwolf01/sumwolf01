@@ -1,59 +1,56 @@
 <div align="center">
 
-# ⚡ SUMWOLF ⚡
+# 👋 Hi, I'm SUMWOLF
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=30&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=900&lines=🚀+Web+Designer;🎨+UI%2FUX+Designer;💻+Front-End+Developer;🔍+SEO+Enthusiast;🎮+Future+Game+Developer;🌍+Open+to+Global+Opportunities" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=30&duration=3500&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=Web+Designer;UI%2FUX+Designer;Front-End+Developer;SEO+Enthusiast;Future+Game+Developer;Always+Learning+New+Technologies" alt="Typing SVG" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=WELCOME%20TO%20MY%20CYBERSPACE&fontColor=00F5FF&color=0:0F172A,50:111827,100:1E3A8A"/>
+### 🚀 Building Modern, Responsive & User-Centric Digital Experiences
 
-![Profile Views](https://komarev.com/ghpvc/?username=sumwolf01&label=PROFILE+VIEWS&color=00F5FF&style=for-the-badge)
+<p>
+  <img src="https://komarev.com/ghpvc/?username=sumwolf01&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+  <img src="https://img.shields.io/github/followers/sumwolf01?style=for-the-badge"/>
+  <img src="https://img.shields.io/github/stars/sumwolf01?style=for-the-badge"/>
+</p>
 
 </div>
 
 ---
 
-# 💫 SYSTEM STATUS
+# 💫 About Me
 
-```yaml
-Alias: SUMWOLF
-Role: Web Designer | UI/UX Designer | Front-End Developer
-Education: Electronics & Communication Engineering (ECE)
-Mission: Building Modern Digital Experiences
-Status: Open for Freelance • Internship • Collaboration
-Location: India 🇮🇳
-```
+🎓 Electronics & Communication Engineering (ECE) Student
 
----
+💻 Passionate about Web Design, UI/UX Design, Front-End Development & SEO
 
-# 🚀 ABOUT ME
+🎯 Helping businesses create beautiful, responsive, and user-focused websites.
 
-I'm **SUMWOLF**, an Electronics & Communication Engineering student passionate about creating modern, responsive, and user-focused digital products.
+🌱 Currently learning React, Node.js, Game Development, and AI.
 
-I enjoy combining clean code, thoughtful design, and performance optimization to build websites that deliver real value for users and businesses.
+🌍 Open to Freelance Projects, Remote Jobs, Internships & Agency Partnerships.
 
 ---
 
-# ⚡ TECH STACK
+# 🚀 Tech Stack
 
-### 💻 Languages
+### Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,js,python,c"/>
 </p>
 
-### 🚀 Frameworks
+### Frameworks
 
 <p>
 <img src="https://skillicons.dev/icons?i=react,tailwind,nodejs"/>
 </p>
 
-### 🎨 Design
+### Design
 
 <p>
 <img src="https://skillicons.dev/icons?i=figma,photoshop"/>
 </p>
 
-### 🛠 Tools
+### Tools
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,wordpress"/>
@@ -61,35 +58,19 @@ I enjoy combining clean code, thoughtful design, and performance optimization to
 
 ---
 
-# 🏆 PREMIUM DEVELOPER BADGES
-
-![](https://img.shields.io/badge/Web_Designer-00F5FF?style=for-the-badge)
-
-![](https://img.shields.io/badge/UI%2FUX-Designer-8A2BE2?style=for-the-badge)
-
-![](https://img.shields.io/badge/Front--End-Developer-00C853?style=for-the-badge)
-
-![](https://img.shields.io/badge/SEO-Enthusiast-FF9800?style=for-the-badge)
-
-![](https://img.shields.io/badge/Open_Source-Learner-blue?style=for-the-badge)
-
-![](https://img.shields.io/badge/Game_Development-Learning-red?style=for-the-badge)
-
----
-
-# 📊 GITHUB ANALYTICS
+# 📊 GitHub Statistics
 
 <p align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=sumwolf01&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=sumwolf01&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumwolf01&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumwolf01&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 ---
 
-# 🔥 GITHUB STREAK
+# 🔥 GitHub Streak
 
 <p align="center">
 
@@ -99,7 +80,7 @@ I enjoy combining clean code, thoughtful design, and performance optimization to
 
 ---
 
-# 📈 CONTRIBUTION GRAPH
+# 📈 Contribution Graph
 
 <p align="center">
 
@@ -109,54 +90,53 @@ I enjoy combining clean code, thoughtful design, and performance optimization to
 
 ---
 
-# 🏆 GITHUB TROPHIES
+# 🏆 GitHub Trophies
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=sumwolf01&theme=algolia&row=2&column=4&no-frame=true"/>
+<img src="https://github-profile-trophy.vercel.app/?username=sumwolf01&theme=tokyonight&no-frame=true&row=1&column=7"/>
 
 </p>
 
 ---
 
-# 🎯 CURRENT GOALS
+# 🌟 Current Goals
 
-- 🌐 Build Professional Web Applications
-- 🎨 Master UI/UX Design
-- ⚛️ Become an Advanced React Developer
+- 🚀 Build Professional Portfolio
+- 💼 Get Internship
+- 🌍 Work With International Clients
 - 🎮 Publish My First Game
-- 🚀 Build 50+ Quality Projects
 - 🤝 Contribute to Open Source
-- 🌍 Work with International Clients
+- 🏢 Build ZERO Digital Agency
 
 ---
 
-# 📂 FEATURED PROJECTS
+# 📌 Featured Projects
 
-🌐 Portfolio Website
+🔹 Portfolio Website
 
-🛒 E-Commerce Website
+🔹 E-Commerce Website
 
-🎨 UI/UX Case Studies
+🔹 Landing Page
 
-📈 SEO Projects
+🔹 UI/UX Case Study
 
-🐍 Python Automation
+🔹 SEO Projects
 
-🎮 Game Development
+🔹 Python Projects
 
 ---
 
-# 🤝 CONNECT WITH ME
+# 🤝 Connect With Me
 
 <p align="center">
 
-<a href="https://github.com/sumwolf01">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
 <a href="https://www.linkedin.com/in/sumitdas09">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+
+<a href="https://github.com/sumwolf01">
+<img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
 <a href="mailto:sumwolf09@gmail.com">
@@ -167,18 +147,18 @@ I enjoy combining clean code, thoughtful design, and performance optimization to
 
 ---
 
-# 💡 CYBER QUOTE
+# 💡 Quote
 
-> **"Design the Future. Build with Purpose. Never Stop Learning."**
+> **"Design beautiful experiences. Build impactful solutions. Never stop learning."**
 
 ---
 
 <div align="center">
 
-## ⚡ Thanks for Visiting My Profile ⚡
+## ⭐ Thanks for visiting my profile!
 
-*"Turning ideas into impactful digital experiences—one project at a time."*
+If you like my work, consider ⭐ starring my repositories and following me.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:00F5FF,100:6C63FF"/>
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
 
 </div>
